@@ -1,23 +1,30 @@
 {
-  "version": 2,
   "skills": {
-    "modern-web-guidance": {
-      "source": "GoogleChrome/modern-web-guidance",
-      "sourceType": "github",
-      "skillPath": "skills/modern-web-guidance/SKILL.md",
-      "computedHash": "9e69ce00dc314b64f6664031b70295ea46c7de93ac682c624808df6e48e08b66"
-    },
     "class-recipe": {
-      "source": "lynstack/recipe",
-      "sourceType": "github",
+      "computedHash": "19f95892be8565f0cea9834a4b315f40b24c5fd53f03fe678faa736a72e85d81",
       "skillPath": "packages/class-recipe/skills/class-recipe/SKILL.md",
-      "computedHash": "19f95892be8565f0cea9834a4b315f40b24c5fd53f03fe678faa736a72e85d81"
+      "source": "lynstack/recipe",
+      "sourceType": "github"
+    },
+    "migrate-oxlint": {
+      "commit": "e5c175fdea3eaa441b4de87056318440029b734f",
+      "computedHash": "bb1371a15f1248a9a929cc4f5277a7dd5347d1e0ddb7fcbd7338176f268728f6",
+      "skillPath": ".agents/skills/migrate-oxlint/SKILL.md",
+      "source": "oxc-project/oxc",
+      "sourceType": "github"
+    },
+    "modern-web-guidance": {
+      "computedHash": "9e69ce00dc314b64f6664031b70295ea46c7de93ac682c624808df6e48e08b66",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
     },
     "varlock": {
-      "source": "dmno-dev/varlock",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/varlock/SKILL.md",
-      "computedHash": ""
+      "source": "dmno-dev/varlock",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
