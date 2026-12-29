@@ -12,7 +12,6 @@
   "[javascriptreact]": {
     "editor.formatOnSave": false
   },
-  "editor.defaultFormatter": "oxc.oxc-vscode",
   "editor.codeActionsOnSave": {
     "source.fixAll": true
   }
