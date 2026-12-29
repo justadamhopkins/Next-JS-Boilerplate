@@ -2,5 +2,5 @@
 @import 'tailwindcss';
 
 @theme {
-    --spacing-siteMaxWidth: 120rem;
+  --spacing-siteMaxWidth: 120rem;
 }
