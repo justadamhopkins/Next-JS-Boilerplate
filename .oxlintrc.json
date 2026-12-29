@@ -246,7 +246,7 @@
         ],
         "naming/type-prefix": "error"
       },
-      "jsPlugins": ["./lint/namingConventionPlugin.mjs"],
+      "jsPlugins": ["./src/libs/oxlint/plugins/namingConventionPlugin.mjs"],
       "plugins": ["import"],
       "env": {
         "es2019": true
