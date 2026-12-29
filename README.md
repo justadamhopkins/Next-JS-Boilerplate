@@ -62,8 +62,8 @@ pnpm start        # Start production server
 pnpm test         # Run tests with Vitest
 pnpm lint         # Lint code
 pnpm lint:fix     # Fix linting issues
-pnpm format       # Format code
-pnpm format:check # Check formatting
+pnpm ox:format    # Format code
+pnpm ox:check     # Check formatting
 pnpm typecheck    # Type check with TypeScript
 pnpm sb:dev       # Run Storybook
 pnpm sb:build     # Build Storybook
